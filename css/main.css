@@ -1,0 +1,105 @@
+@font-face {
+  font-family: "young-serif";
+  src: url("../assets/fonts/young-serif/YoungSerif-Regular.ttf")
+    format("truetype");
+}
+
+@font-face {
+  font-family: "outfit";
+  src: url("../assets/fonts/outfit/Outfit-Regular.ttf") format("truetype");
+}
+
+:root {
+  /* Basic Colors */
+  --clr-White: hsl(0, 0%, 100%);
+  --clr-Stone-100: hsl(30, 54%, 90%);
+  --clr-Stone-150: hsl(30, 18%, 87%);
+  --clr-Stone-600: hsl(30, 10%, 34%);
+  --clr-Stone-900: hsl(24, 5%, 18%);
+
+  --clr-Brown-800: hsl(14, 45%, 36%);
+
+  --clr-Rose-800: hsl(332, 51%, 32%);
+  --clr-Rose-50: hsl(330, 100%, 98%);
+
+  /* Background Colors */
+  --clr-main-background: var(--clr-Rose-50);
+  --clr-recipe-background: var(--clr-White);
+
+  /* Fonts Colors */
+  --clr-font-main-text: var(--clr-Stone-600);
+  --clr-font-preparation-heading: var(--clr-Rose-800);
+  --clr-font-sections-headings: var(--clr-Brown-800);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "outfit", sans-serif;
+  font-size: 16px;
+  color: var(--clr-font-main-text);
+}
+
+/* HTML tags styling */
+main {
+  width: 100%;
+  height: 100%;
+  background-color: var(--clr-main-background);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+img {
+  width: 100%;
+}
+
+/* ----------------------------- */
+/*            Classes            */
+/* ----------------------------- */
+.recipe {
+  width: 90%;
+  max-width: 700px;
+  padding: 2.5rem;
+  margin: 5rem 0;
+  border-radius: 1rem;
+
+  background-color: var(--clr-recipe-background);
+}
+
+.recipe_figure img {
+  border-radius: 0.7rem;
+}
+
+.recipe_heading {
+  font-family: "young-serif", serif;
+  font-size: 2.5rem;
+  color: var(--clr-Stone-900);
+  margin: 1.5rem 0;
+}
+
+.recipe_preparation {
+  /* margin: 2rem; */
+  padding: 2rem;
+  border-radius: 15px;
+  background-color: var(--clr-main-background);
+}
+
+/* ----------------------------- */
+/*            Ids               */
+/* --------------------------- */
+#preparation-heading {
+  font-family: "outfit", sans-serif;
+  font-size: 1.3rem;
+  color: var(--clr-font-preparation-heading);
+}
+
+#ingredients_heading,
+#instructions_heading,
+#nutrition_heading {
+  font-family: "young-serif", serif;
+  font-size: 1.5rem;
+  color: var(--clr-font-sections-headings);
+  margin: 1.5rem 0;
+}
